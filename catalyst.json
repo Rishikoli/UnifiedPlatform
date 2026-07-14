@@ -1,0 +1,26 @@
+{
+  "client": {
+    "source": "client"
+  },
+  "appsails": [
+    {
+      "name": "backend_service",
+      "source": "appsail/backend_service",
+      "type": "custom"
+    }
+  ],
+  "functions": [
+    {
+      "name": "event_triggers",
+      "source": "functions/event_triggers",
+      "type": "event",
+      "language": "python"
+    },
+    {
+      "name": "zia_voice",
+      "source": "functions/zia_voice",
+      "type": "advanced",
+      "language": "python"
+    }
+  ]
+}
